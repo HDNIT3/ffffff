@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\components",
+    "\\src\\components\\modals",
+    "\\src\\components\\modals\\operation",
+    "\\src\\components\\modals\\profile",
+    "\\src\\pages",
+    "\\src\\pages\\Admin",
+    "\\src\\services",
+    "\\src\\styles"
+  ],
+  "SelectedNode": "\\src\\services\\ReviewService.js",
+  "PreviewInSolutionExplorer": false
+}
